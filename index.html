@@ -1,353 +1,239 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bunty Prasad Nayak</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>Bunty Prasad Nayak · AI Engineer</title>
+    <meta name="description" content="Bunty Prasad Nayak — AI Engineer in core R&D at Bharat Electronics. Agentic AI, RAG, GraphRAG and offline, on-prem LLM systems.">
+    <meta name="theme-color" content="#08090d">
+    <meta property="og:title" content="Bunty Prasad Nayak · AI Engineer">
+    <meta property="og:description" content="I build AI that works where the cloud can't — agents, RAG and offline LLM systems.">
     <meta name="google-site-verification" content="ZFgO3qqsH6hNRN1ndjhW5nZO0CUaD07MD0Pv97fQOas" />
-    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2308090d'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%237cf5c4' font-family='Arial' font-weight='bold'>B</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // apply saved theme before paint
+        try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
     <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "e8pkmik3iy");
-</script>
-
-    <script src="https://kit.fontawesome.com/570b85b009.js" crossorigin="anonymous"></script>
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "e8pkmik3iy");
+    </script>
 </head>
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <!-- <img src="images/logo.png" class ="logo"> -->
-                <ul><a href="#header" class="logo-text"><span>B</span>unty.</a> </ul> 
-                    <!-- class="logo-text"><span>B</span>unty. -->
-                <ul>
-                    <li><a href="#header">Home</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="progress"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- ================= NAV ================= -->
+    <header id="nav">
+        <div class="wrap nav-inner">
+            <a href="#home" class="brand" aria-label="Home"><span class="brand-mark">B</span><span class="brand-text">bunty<span>.ai</span></span></a>
+            <nav aria-label="Primary">
+                <ul id="nav-links">
                     <li><a href="#about">About</a></li>
-                    <li><a href="#domain">Domain</a></li>
-                    <li><a href="#project">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#achievements">Research</a></li>
                     <li><a href="#contact">Contact</a></li>
-
-                    <!-- <i class = "fas-fa-times" onclick="closemenu()"></i> -->
                 </ul>
-                <!-- <i class = "fas-fa-bars" onclick="openmenu()"></i> -->
             </nav>
-
-            <div class="header_text">
-                <p> I'm a <span class="auto-type"></span> </p>
-                <h1>Hi, I'm <span>Bunty Prasad </span><br>Nayak</h1>
-
-                <!-- <button class="btn-primary" onclick="sendEmail()">Hire Me</a></button> -->
-                
-                <!-- onclick="location.href='mailto:xyz@abc.com';">Send E-Mail -->
-
+            <div class="nav-actions">
+                <button class="kbd-btn" id="open-palette" aria-label="Open command palette"><i class="fas fa-magnifying-glass"></i><span>Search</span><kbd>⌘K</kbd></button>
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark theme"><i class="fas fa-moon"></i></button>
+                <button class="icon-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
             </div>
         </div>
-    </div>
+    </header>
 
-<!-- -------------------about-------------------- -->
-
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="Buntyprofile.png" >
-                </div>
-                <div class="about-col-2">
-                    <h1 class="sub-title">About Me</h1>
-                    <p>I am Bunty Prasad nayak , Computer Science Student graduate in 2024 looking for Summer internship. I am interested in Software Development and Machine learning . <br> I possess a strong eye for detail and can thrive independently as well as in a team environment.</p>
-
-                    <div class="tab-title">
-                        <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
-
-                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
-
-                        <p class="tab-links" onclick="opentab('education')">Education</p>
+    <main id="main">
+        <!-- ================= HERO ================= -->
+        <section id="home" class="hero">
+            <canvas id="net" aria-hidden="true"></canvas>
+            <div class="hero-fade" aria-hidden="true"></div>
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <div class="status-pill" data-anim><span class="dot"></span>Now building: <b id="now-building"></b></div>
+                    <h1 class="hero-title" id="hero-title" data-anim></h1>
+                    <p class="hero-sub" data-anim>
+                        <span class="mono">$</span> building <span class="typed" id="typed"></span><span class="caret">▍</span>
+                    </p>
+                    <p class="hero-intro" id="hero-intro" data-anim></p>
+                    <div class="hero-cta" data-anim>
+                        <a href="#projects" class="btn btn-primary">See my work <i class="fas fa-arrow-down"></i></a>
+                        <a id="cv-btn" class="btn btn-ghost" target="_blank" rel="noopener">Résumé <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        <button class="btn btn-ghost" data-open-chat><i class="fas fa-comment-dots"></i> Ask my AI</button>
                     </div>
-
-                    <div class="tab-contents active-tab" id ="skills">
-                        <ul>
-                            <li><span>Machine Learning</span><br> Building ML Model </li>
-
-                            <li><span>UI/UX</span><br> Designing Web App Interface </li>
-                            
-                            <li><span>Python</span><br> Flask / Django </li>
-                            <li><span>Git/Github</span>
-                            <li><span>MySQL</span>
-                            <li><span>Problem Solving</span><br> Data Structure and Algorithm </li>
-
-                        </ul>
-                    </div>
-                    
-                    <div class="tab-contents" id = "experience">
-                        <ul>
-                            <li><span>May 2022 - June 2022</span><br> Intern in System Department at Central Coalfield Limited</li> </li>
-
-                            
-                    </div>  
-                    
-                    <div class="tab-contents" id = "education">
-                        <ul>
-                            <li><span>August 2020 - July 2024</span><br> B.E. (CSE) - Chandigarh University <br>8.04 CGPA <a href="">(till 4th sem)</a> </li> 
-
-                            <li><span>2018 - 2020</span><br> Intermediate - DAV Public School, Dhori <br>91.4%  <a href="https://drive.google.com/file/d/1PEmMmeK5r8Eag2dHdAbK_vwvzxLI_JML/view?usp=sharing" target="_blank">Link</a></li>
-                            <li><span>2005 - 2018</span><br> Matriculation - Bharat Singh Public School <br>89.4%  <a  href="https://drive.google.com/file/d/1Br7fTU7JtDS5jTD3QUn28VqegT1BrdS8/view?usp=sharing" target="_blank">Link</a></li>
-                    </div>      
-
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-
-
- <!--My Domain -->   
-<div id="domain">
-    <div class="container">
-        <h1 class="sub-title">My Domain</h1>
-        <div class="domain-list">
-            <div>
-                <i class="fas fa-code"></i>
-                <h2>Web Development</h2>
-                <br>
-                <p>A UI/UX, and front-end web developer for applying interactive and visual design principles on websites and web applications for a positive and cohesive user experience. Uses HTML, CSS, and other design tools to achieve responsive designs.</p> </p>
-                <a href="#">Learn More</a>
-            </div>
-
-            <div>
-                <i class="fas fa-crop-alt"></i>
-                
-                <h2>Machine Learning Development</h2>
-                <br>
-                <p>My work and learning is focused on producing Machine Learning impact.I like to solve business challenges  that matter to organisation and their customer. I can work independently as well as in a team environment.
-                     </p>
-                <a href="#">Learn More</a>
-            </div>
-            
-            <div>
-                <i class="fab fa-app-store"></i>
-                <h2>Research Assistant</h2>
-                <br>
-                <p>I will be happy if I am your Research Assistant for different projects and experiments in Machine Learning and Deep Learning . I have very keen interest in Research </p>
-                <a href="#">Learn More</a>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--Course and Certificate and Acheivement-->
-
-<div id ="course"> 
-    <div class="container">
-        <h1 class="project-title">Courses,Certificates and Achievements</h1>
-        <div class="rows">
-
-            <div class="Course-col1">
-                <h2>Machine Learning </h2>
-                <p>Coursera</p>
-                <a href="https://www.coursera.org/account/accomplishments/certificate/6ZSBM9SUCB9U" target="_blank" >Certificate</a>
-            </div>
-
-            <div class="Course-col2">
-                <h2>Goldman Sachs Engineering Virtual Program </h2>
-                <p>Powered By- Forage ,Practical task modules in: Crack leaked password database</p>
-                <a href="https://www.coursera.org/account/accomplishments/certificate/6ZSBM9SUCB9U" target="_blank" >Certificate</a>  
-            </div>
-
-            <div class="Course-col3">
-                <h2>Contributed to Open Source in Hacktoberfest </h2>
-                <p>Successfully merge multiple pull request in github repository . Learned
-                    different git functionalities , Pull Request , branches , main</p>
-                <a href="" target="_blank" >Certificate</a>  
-            </div>
-               
-            <div class="Course-col4">
-                <h2>Solved More than 100 DSA Problems in different platform</h2>
-                <p>Skill - Problem Solving , Creative thinking</p>
-                <a href="" target="_blank" >Link</a>  
-            </div>
-
-            
-
-            <div class="Course-col5">
-                <h2>30 days Google Cloud Program</h2>
-                <p>Skill - Google Cloud PlatformProblem Solving , Creative thinking</p>
-                <a href="" target="_blank" >Link</a>  
-            </div>
-        </div>
-    </div>
-</div>
-
-    <!--Projects-->
-    <div id ="project"> 
-        <div class="container">
-            <h1 class="project-title">My Awesome Projects</h1>
-            <div class="project-list">
-                <div class="work">
-                    <img src="work-1.png" >
-                    <div class="layer">
-                        <h3>Sentiment Analysis</h3>
-                        <p>Sentiment Classification using LSTM model to classify the tweet either it is positive or negative For Building, used RNN type Neural Network LSTM(Long short term Memory Network )and dense layer at the end and to avoid overfitting we uses drop-out mechanism in between Tools Used - Python, Colab , Tensorflow</p>
-                        <a href="https://github.com/buntyprasadnayak/Sentiment-Analysis" target = "_blank"><i class="fas fa-external-link-alt"></i></a>
+                    <div class="hero-meta" data-anim>
+                        <span><i class="fas fa-briefcase"></i> <span id="meta-role"></span></span>
+                        <span><i class="fas fa-location-dot"></i> <span id="meta-loc"></span></span>
                     </div>
                 </div>
 
-                <div class="work">
-                    <img src="work-2.png" >
-                    <div class="layer">
-                        <h3>Stock price Prediction</h3>
-                        <p>Used Python using streamlit, yahoo finance, and Facebook Prophet A dashboard app use to forecast Stock Prices for any given stock under NASDAQ or NSE as input by the user. Multiple Forecast Components with trend , weekly and yearly basis</p>
-                        <a href=""><i class="fas fa-external-link-alt"></i></a>
+                <div class="hero-card" data-anim aria-hidden="true">
+                    <div class="term-head"><span></span><span></span><span></span><p>agent.py — offline</p></div>
+                    <pre class="term-body" id="term"></pre>
+                </div>
+            </div>
+            <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="eyebrow">01 — About</p>
+                    <h2>Idea to working tool,<br><span class="grad">even without internet.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-photo reveal">
+                        <div class="photo-frame"><img id="photo" alt="Portrait of Bunty Prasad Nayak" loading="lazy"></div>
+                        <div class="photo-tag"><i class="fas fa-shield-halved"></i> On-prem AI · Air-gapped ready</div>
+                    </div>
+                    <div class="about-copy">
+                        <div id="about-text" class="reveal"></div>
+                        <div class="socials reveal" id="about-socials"></div>
                     </div>
                 </div>
+                <div class="focus-grid" id="focus"></div>
+                <div class="stats" id="stats"></div>
+            </div>
+        </section>
 
-                <div class="work">
-                    <img src="work-3.png" >
-                    <div class="layer">
-                        <h3>Quote Chorme Extension</h3>
-                        <p>This is Quote chrome Extension in which It shows Motivational and Inspirational Quotes on every click.
-                            Tool used - HTML, CSS , JavaScript
-                        </p>
-                        <a href="https://github.com/buntyprasadnayak/Quote-Chrome_Extension" target="_blank"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
+        <!-- ================= EXPERIENCE ================= -->
+        <section id="experience" class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="eyebrow">02 — Experience</p>
+                    <h2>Where I've <span class="grad">shipped.</span></h2>
                 </div>
-                
-    
-                   
+                <div class="exp reveal">
+                    <div class="exp-tabs" role="tablist" id="exp-tabs" aria-label="Companies"></div>
+                    <div class="exp-panel" id="exp-panel" role="tabpanel"></div>
+                </div>
             </div>
-            <a href="https://github.com/buntyprasadnayak?tab=repositories" target="_blank" class="btn ">See More</a>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects" class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="eyebrow">03 — Projects</p>
+                    <h2>Things I've <span class="grad">built.</span></h2>
+                    <p class="section-note">Click any card for details.</p>
+                </div>
+                <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+                <div class="projects" id="project-grid"></div>
+
+                <div class="roadmap reveal">
+                    <h3><i class="fas fa-route"></i> What's next</h3>
+                    <div class="road" id="roadmap"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section id="skills" class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="eyebrow">04 — Skills</p>
+                    <h2>My <span class="grad">toolkit.</span></h2>
+                </div>
+            </div>
+            <div class="marquee reveal" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+            <div class="wrap">
+                <div class="skills" id="skills-grid"></div>
+            </div>
+        </section>
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+        <section id="achievements" class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="eyebrow">05 — Research &amp; achievements</p>
+                    <h2>Papers, certs &amp; <span class="grad">milestones.</span></h2>
+                </div>
+                <div class="ach" id="ach-grid"></div>
+                <h3 class="sub-head reveal"><i class="fas fa-graduation-cap"></i> Education</h3>
+                <div class="edu" id="edu-grid"></div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact" class="section">
+            <div class="wrap">
+                <div class="contact-card reveal">
+                    <div class="contact-left">
+                        <p class="eyebrow">06 — Contact</p>
+                        <h2>Let's build something <span class="grad">useful.</span></h2>
+                        <p class="muted">Open to AI engineering roles, GenAI collaborations and problems where the cloud isn't an option.</p>
+                        <div class="contact-lines">
+                            <button class="copy-line" id="copy-email"><i class="fas fa-envelope"></i><span id="c-email"></span><i class="fas fa-copy hint"></i></button>
+                            <a class="copy-line" id="c-phone-link"><i class="fas fa-phone"></i><span id="c-phone"></span></a>
+                        </div>
+                        <div class="socials" id="contact-socials"></div>
+                    </div>
+                    <form class="contact-form" name="submit-to-google-sheet">
+                        <label><span>Name</span><input type="text" name="Name" required autocomplete="name"></label>
+                        <label><span>Email</span><input type="email" name="Email" required autocomplete="email"></label>
+                        <label><span>Message</span><textarea name="Message" rows="5" required></textarea></label>
+                        <button type="submit" class="btn btn-primary">Send message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>© <span id="year"></span> Bunty Prasad Nayak</p>
+            <p class="muted">Press <kbd>⌘K</kbd> to jump anywhere</p>
+        </div>
+    </footer>
+
+    <!-- ================= OVERLAYS ================= -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-card">
+            <button class="icon-btn modal-close" data-close aria-label="Close"><i class="fas fa-xmark"></i></button>
+            <div id="pm-body"></div>
         </div>
     </div>
-    
-<!-- -------------------Contact -------------------- -->
-<div id="contact">
-    <div class="container">
-        <div class="row">
-            <div class="contact-left">
-                <h1 class="sub-title">Contact Me</h1>
-                <p> <i class="fas fa-paper-plane"></i> buntyprasadnayak60@gmail.com</p>
-                <p> <i class="fas fa-phone-square-alt"></i> 9546621629</p>
-                <div class="social-icons">
-                    <a href=""><i class="fab fa-facebook"></i></a>
-                    <a href="https://twitter.com/BuntyPrasadNay1" target="_blank"><i class="fab fa-twitter"></i></a>
-                    <a href=""><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/buntyprasadnayak/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            </div>
-            <a href="https://drive.google.com/file/d/1uuHpMbOVQkI6SRLjGZ17etLchnh3Ciz6/view" target="_blank"  download class="btn btn2">Download CV</a>
-        </div>
 
-            <div class="contact-right">
-                <form  name="submit-to-google-sheet">
-                    <input type="text" name="Name" placeholder="Your Name" required>
-                    <input type="email" name="Email" placeholder="Your Email" required>
-
-                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                    <button type="Submit" class="btn btn2">Submit</button>
-                </form>
-                <span id="msg"></span>
-            </div>
+    <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="palette-card">
+            <div class="palette-input"><i class="fas fa-magnifying-glass"></i><input id="palette-input" placeholder="Jump to a section, open a link…" autocomplete="off"><kbd>esc</kbd></div>
+            <ul id="palette-list" role="listbox"></ul>
         </div>
     </div>
-    <div class="copyright">
-        <p> © Copyright . Made with ❤️ by <span class="name-copyright">B</span> <span class="name2-copyright">unty.</span> </p>
-        
+
+    <!-- Ask-my-AI: runs 100% in the browser, no API calls -->
+    <button class="chat-fab" id="chat-fab" data-open-chat aria-label="Ask my AI assistant"><i class="fas fa-comment-dots"></i></button>
+    <div class="chat" id="chat" hidden>
+        <div class="chat-head">
+            <div><b>Ask Bunty's AI</b><p><span class="dot"></span> Runs offline in your browser — no cloud</p></div>
+            <button class="icon-btn" id="chat-close" aria-label="Close chat"><i class="fas fa-xmark"></i></button>
+        </div>
+        <div class="chat-body" id="chat-body" aria-live="polite"></div>
+        <div class="chat-suggest" id="chat-suggest"></div>
+        <form class="chat-input" id="chat-form">
+            <input id="chat-text" placeholder="Ask about experience, RAG, projects…" autocomplete="off" aria-label="Your question">
+            <button class="icon-btn" aria-label="Send"><i class="fas fa-arrow-up"></i></button>
+        </form>
     </div>
-</div>
 
-    <!--JAVASCRIPT -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-<script> 
+    <div class="toast" id="toast" role="status"></div>
 
-    var typed = new Typed(".auto-type" , {
-        strings : ["Software Engineer !" , "ML Engineer !", "Researcher !"  ],
-        typeSpeed : 100,
-        backspeed : 300,
-        loop: true
-    })
-
-
-    var tablinks = document.getElementsByClassName("tab-links");
-    var tabcontents = document.getElementsByClassName("tab-contents");
-
-    function opentab(tabname) {
-        for(tablink of tablinks) {
-            tablink.classList.remove("active-link");
-        }
-
-        for(tabcontent of tabcontents){
-            tabcontent.classList.remove("active-tab");
-        }
-
-        event.currentTarget.classList.add("active-link");
-        document.getElementById(tabname).classList.add("active-tab");
-    }
-
-    // var Hire = document.getElementById("HireMessage");
-    // function ShowMessage(){
-    //     document.getElementsByClassName('btn-primary').innerHTML = "Thank you !, for hiring me ! ";
-    //     // alert("Please")
-    // }
-    
-    function sendEmail() {
-        var email ="buntyprasadnayak60@gmail.com";
-        location.href = "mailto:"+email;
-    }
-
-    
-
-</script> 
-
-<script>
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbxOSsgpi5e3fEY-o-PuSpx0OJ2TlTnMoM3EJX_d-ZX6CQ8S2HBx7kMhmtNhalc6kSSheg/exec'
-    const form = document.forms['submit-to-google-sheet']
-    const msg = document.getElementById("msg")
-  
-    form.addEventListener('submit', e => {
-      e.preventDefault()
-      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-        .then(response => {msg.innerHTML = "Message sent successfully"
-        setTimeout(function(){
-            msg.innerHTML = ""
-        },5000)
-        form.reset()
-    })
-    .catch(error => console.error('Error!', error.message))
-    })
-  </script>
-
-
+    <script src="data.js"></script>
+    <script src="script.js"></script>
 </body>
-    
-    <script type="module">
-  // Import the functions you need from the SDKs you need
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.12.1/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.12.1/firebase-analytics.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
-
-  // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyDU_beQawc3MJchW1LGxmL40aEe7xC35UQ",
-    authDomain: "buntyprasadnayak-8467c.firebaseapp.com",
-    projectId: "buntyprasadnayak-8467c",
-    storageBucket: "buntyprasadnayak-8467c.appspot.com",
-    messagingSenderId: "249124955482",
-    appId: "1:249124955482:web:d10814884aa954a077ff63",
-    measurementId: "G-8HT8NMYX8H"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-</script>
-    
-    
 </html>
-
